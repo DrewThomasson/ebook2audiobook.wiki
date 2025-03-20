@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/37b15fc6-5920-4d1b-af27-cbefe054a235
 time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine yourtts --headless  --output_format mp4
 ```
 
-86.74s user 29.47s system 437% cpu 26.569 total
+84.85s user 25.78s system 433% cpu 25.532 total
 
 ### Result
 
