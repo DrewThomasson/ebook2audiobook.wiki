@@ -61,5 +61,31 @@ https://github.com/user-attachments/assets/a7277f69-d4f5-4aed-a981-ec4ec538cdce
 
 
 
+```
+time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine vits --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+```
+
+486.94s user 217.13s system 446% cpu 2:37.54 total
+
+### Result 
+
+
+https://github.com/user-attachments/assets/329e2a36-e408-478d-82bd-1fc63c7cb98c
+
+
+
+
+```
+time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine fairseq --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+```
+
+464.46s user 185.71s system 609% cpu 1:46.71 total
+
+### Result
+
+
+https://github.com/user-attachments/assets/3d659884-ce09-434e-81c4-824265217803
+
+
 
 
