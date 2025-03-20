@@ -36,5 +36,18 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engi
 https://github.com/user-attachments/assets/dc58bfba-4064-40db-94c4-ac4fd78726b6
 
 
+```
+time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine xtts --headless  --output_format mp4
+```
+
+2860.29s user 506.66s system 734% cpu 7:38.50 total
+
+### Result
+
+
+https://github.com/user-attachments/assets/eeb52222-cc4f-456a-b166-561b0493bd41
+
+
+
 
 
