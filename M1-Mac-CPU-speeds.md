@@ -49,5 +49,17 @@ https://github.com/user-attachments/assets/eeb52222-cc4f-456a-b166-561b0493bd41
 
 
 
+```
+time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine yourtts --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+```
+
+189.53s user 71.35s system 544% cpu 47.883 total
+
+### Result
+
+https://github.com/user-attachments/assets/a7277f69-d4f5-4aed-a981-ec4ec538cdce
+
+
+
 
 
