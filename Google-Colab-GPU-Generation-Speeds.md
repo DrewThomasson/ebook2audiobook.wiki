@@ -39,6 +39,15 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 
 ### fairseq Result 
 
+real	1m52.098s
+user	1m37.295s
+sys	0m6.853s
+
+
+https://github.com/user-attachments/assets/0699f98f-8848-4cf2-bf3a-8f89b6ff2f69
+
+
+
 
 
 ```
