@@ -1,5 +1,6 @@
 Google Colab Generation Speeds
 
+ 12.7 GB CPU RAM,  15.0 GB GPU VRAM, T4 GPU
 
 ## File used in testing
 
@@ -15,14 +16,24 @@ GRAPH IMAGE HERE
 <br>
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine vits --headless  --output_format mp4
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine vits --headless  --output_format mp4
 ```
 
 ### vits Result
 
+real	2m27.572s
+user	1m42.995s
+sys	0m8.696s
+
+
+https://github.com/user-attachments/assets/5ab098a2-e8b1-4571-9a7f-d2cbb5dba621
+
+
+
+
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine fairseq --headless  --output_format mp4
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine fairseq --headless  --output_format mp4
 ```
 
 
@@ -31,14 +42,14 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engi
 
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine yourtts --headless  --output_format mp4
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine yourtts --headless  --output_format mp4
 ```
 
 ### yourtts  Result
 
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine xtts --headless  --output_format mp4
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine xtts --headless  --output_format mp4
 ```
 
 ### xtts  Result
@@ -46,7 +57,7 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engi
 
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine yourtts --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine yourtts --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
 ```
 
 ### yourtts voice-cloning Result
@@ -54,7 +65,7 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engi
 
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine vits --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine vits --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
 ```
 
 ### vits voice-cloning  Result 
@@ -63,7 +74,7 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engi
 
 
 ```
-time python app.py --ebook short-poe-tell-tale-heart.txt --device cpu --tts_engine fairseq --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
+time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine fairseq --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
 ```
 
 ### fairseq voice-cloning  Result
