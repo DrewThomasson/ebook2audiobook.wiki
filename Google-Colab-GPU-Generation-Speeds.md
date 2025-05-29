@@ -74,6 +74,10 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 
 ### xtts  Result
 
+real	4m56.529s
+user	4m42.113s
+sys	0m10.280s
+
 
 https://github.com/user-attachments/assets/f212c44c-e388-4eff-b81b-faec812d58c1
 
