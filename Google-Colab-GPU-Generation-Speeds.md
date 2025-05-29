@@ -103,6 +103,11 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 ### vits voice-cloning  Result 
 
 
+https://github.com/user-attachments/assets/b2826e54-91d1-4f72-9520-b9354bc5c6ae
+
+
+
+
 
 
 ```
