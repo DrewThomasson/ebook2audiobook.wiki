@@ -147,13 +147,13 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, Responsive
 const TTSPerformanceChart = () => {
   // Parse the data from the benchmark results
   const data = [
-    { name: 'yourTTS', time: 25.53, color: '#4CAF50', description: 'yourTTS (default)' },
-    { name: 'yourTTS + voice', time: 47.88, color: '#8BC34A', description: 'yourTTS with voice cloning' },
-    { name: 'fairseq', time: 48.71, color: '#2196F3', description: 'fairseq (default)' },
-    { name: 'vits', time: 55.60, color: '#FF9800', description: 'vits (default)' },
-    { name: 'fairseq + voice', time: 106.71, color: '#03A9F4', description: 'fairseq with voice cloning' },
-    { name: 'vits + voice', time: 157.54, color: '#FF5722', description: 'vits with voice cloning' },
-    { name: 'xtts', time: 458.50, color: '#9C27B0', description: 'xtts (default)' }
+    { name: 'fairseq', time: 112.098, color: '#2196F3', description: 'fairseq (default)' },
+    { name: 'yourTTS', time: 117.170, color: '#4CAF50', description: 'yourTTS (default)' },
+    { name: 'vits', time: 147.572, color: '#FF9800', description: 'vits (default)' },
+    { name: 'yourTTS + voice', time: 178.321, color: '#8BC34A', description: 'yourTTS with voice cloning' },
+    { name: 'fairseq + voice', time: 226.987, color: '#03A9F4', description: 'fairseq with voice cloning' },
+    { name: 'vits + voice', time: 227.076, color: '#FF5722', description: 'vits with voice cloning' },
+    { name: 'xtts', time: 296.529, color: '#9C27B0', description: 'xtts (default)' }
   ].sort((a, b) => a.time - b.time);
 
   return (
@@ -193,7 +193,7 @@ const TTSPerformanceChart = () => {
       </div>
       
       <div className="mt-6 text-sm text-gray-600">
-        <p>Test file: short-poe-tell-tale-heart.txt | Device: CPU | Output: MP4</p>
+        <p>Test file: short-poe-tell-tale-heart.txt | Device: GPU | Output: MP4</p>
       </div>
     </div>
   );
