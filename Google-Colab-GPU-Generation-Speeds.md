@@ -2,6 +2,9 @@ Google Colab Generation Speeds
 
  12.7 GB CPU RAM,  15.0 GB GPU VRAM, T4 GPU
 
+<img width="633" alt="image" src="https://github.com/user-attachments/assets/99162b1c-9f8f-4825-bfc3-f4da664decbc" />
+
+
 ## File used in testing
 
 [short-poe-tell-tale-heart.txt](https://github.com/user-attachments/files/19360995/short-poe-tell-tale-heart.txt)
