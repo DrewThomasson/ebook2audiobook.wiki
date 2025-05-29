@@ -56,6 +56,17 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 
 ### yourtts  Result
 
+real	1m57.170s
+user	1m46.175s
+sys	0m6.594s
+
+
+https://github.com/user-attachments/assets/5fb00da7-010f-4fe7-99a8-9330466f3c2f
+
+
+
+
+
 
 ```
 time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine xtts --headless  --output_format mp4
