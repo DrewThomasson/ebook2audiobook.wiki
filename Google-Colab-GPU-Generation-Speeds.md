@@ -124,6 +124,10 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 
 ### fairseq voice-cloning  Result
 
+real	3m46.987s
+user	3m31.117s
+sys	0m10.173s
+
 
 https://github.com/user-attachments/assets/e40283d7-cb9e-472a-a2da-e4f5c580c3ac
 
