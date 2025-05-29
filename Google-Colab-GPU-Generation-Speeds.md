@@ -106,6 +106,10 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 
 ### vits voice-cloning  Result 
 
+real	3m47.076s
+user	3m23.998s
+sys	0m11.071s
+
 
 https://github.com/user-attachments/assets/b2826e54-91d1-4f72-9520-b9354bc5c6ae
 
