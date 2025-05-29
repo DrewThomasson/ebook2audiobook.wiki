@@ -75,6 +75,9 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 ### xtts  Result
 
 
+https://github.com/user-attachments/assets/f212c44c-e388-4eff-b81b-faec812d58c1
+
+
 
 ```
 time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine yourtts --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
