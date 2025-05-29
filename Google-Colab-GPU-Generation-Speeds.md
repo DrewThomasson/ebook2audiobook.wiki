@@ -90,6 +90,11 @@ time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engi
 ### yourtts voice-cloning Result
 
 
+https://github.com/user-attachments/assets/b68c591e-7d19-44f3-8e9e-81b9ce173b09
+
+
+
+
 
 ```
 time python app.py --ebook short-poe-tell-tale-heart.txt --device gpu --tts_engine vits --headless  --output_format mp4 --voice voices/eng/elder/male/CraigGutsy_24000.wav
