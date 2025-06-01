@@ -16,6 +16,7 @@ nvcc -V # Using the CUDA Toolkit Version (Compiler Version)
 ```
 <details>
   <summary>Example nvidia-smi Output Click to expand</summary>
+
 ```bash
 +-----------------------------------------------------------------------------+
 | NVIDIA-SMI 535.104.05   Driver Version: 535.104.05   CUDA Version: 12.2     |
@@ -34,6 +35,7 @@ nvcc -V # Using the CUDA Toolkit Version (Compiler Version)
 
 <details>
   <summary>Example nvcc Output Click to expand</summary>
+
 ```bash
 nvcc: NVIDIA (R) Cuda compiler driver
 Copyright (c) 2005-2023 NVIDIA Corporation
