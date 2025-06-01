@@ -97,7 +97,7 @@ docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
 
 # Docker compose
 
-Modify the `docker-compose.yml`
+1. Modify the `docker-compose.yml`
 
 ```bash
 
@@ -106,7 +106,7 @@ Change *gpu-disabled -> *gpu-enabled
 TORCH_VERSION= [cuda12, cuda11, cuda128, rocm, xpu, cpu]
 ```
 
-Start the Service again
+2. Start the Service again
 
 ```
 # Docker
