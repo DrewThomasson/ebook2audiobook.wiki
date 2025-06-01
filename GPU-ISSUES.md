@@ -14,6 +14,33 @@ nvcc --version # Using the CUDA Toolkit Version (Compiler Version)
 nvcc -V # Using the CUDA Toolkit Version (Compiler Version)
 
 ```
+<details>
+  <summary>Example nvidia-smi Output Click to expand</summary>
+
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 535.104.05   Driver Version: 535.104.05   CUDA Version: 12.2     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA GeForce RTX 4090    Off  | 00000000:01:00.0 Off |                  N/A |
+|  0%   34C    P8    23W / 450W |     22MiB / 24564MiB |      0%      Default |
+|                               |                      |                  N/A |
++-------------------------------+----------------------+----------------------+
+...
+</details>
+
+<details>
+  <summary>Example nvcc Output Click to expand</summary>
+
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2023 NVIDIA Corporation
+Built on Mon_Apr__3_17:16:06_PDT_2023
+Cuda compilation tools, release 12.2, V12.2.140
+Build cuda_12.2.r12.2/compiler.32793473_0
+</details>
+
 
 # Local installation
 
