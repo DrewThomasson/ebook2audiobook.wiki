@@ -1,7 +1,5 @@
 Help! I am running ebook2audiobook but my NVIDIA GPU is never detected only CPU works!
 
-If you are running into GPU issues:
-
 ## First check what CUDA version You have installed
 
 ```bash
