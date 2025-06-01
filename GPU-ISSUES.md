@@ -75,7 +75,7 @@ pip install --no-cache-dir --pre torch torchvision torchaudio --index-url https:
 
 # Docker
 
-First build the image with the correct CUDA version
+1. First build the image with the correct CUDA version
 
 ```bash
 # For CUDA 12.8
@@ -89,7 +89,7 @@ docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda11
 
 ```
 
-Try running the build ebook2audiobook image
+2. Try running the build ebook2audiobook image
 
 ```bash
 docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
