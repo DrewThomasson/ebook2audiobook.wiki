@@ -103,7 +103,7 @@ docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
 
 Change *gpu-disabled -> *gpu-enabled
 # Specify the correct Torch CUDA VERSION at 
-TORCH_VERSION= [cuda121, cuda118, cuda128, rocm, xpu, cpu] # Any cuda version number should work
+TORCH_VERSION= [cuda121, cuda118, cuda128, rocm, xpu, cpu]  # All CUDA version numbers should work, Ex: CUDA 11.6-> cuda116
 ```
 
 2. Start the Service again
