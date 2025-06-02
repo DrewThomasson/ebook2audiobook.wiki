@@ -1,4 +1,4 @@
-Help! I am running ebook2audiobook but my NVIDIA GPU is never detected only CPU works!
+## Help! I'm running ebook2audiobook but my NVIDIA GPU is never detected only CPU works!
 
 ## First check what CUDA version You have installed
 
@@ -81,11 +81,11 @@ pip install --no-cache-dir torch torchvision torchaudio --index-url https://down
 # For CUDA 12.8
 docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda128
 
-# For CUDA 12
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda12
+# For CUDA 12.1
+docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda121
 
-# For CUDA 11
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda11
+# For CUDA 11.8
+docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda118
 
 ```
 
@@ -103,7 +103,7 @@ docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
 
 Change *gpu-disabled -> *gpu-enabled
 # Specify the correct Torch CUDA VERSION at 
-TORCH_VERSION= [cuda12, cuda11, cuda128, rocm, xpu, cpu]
+TORCH_VERSION= [cuda121, cuda118, cuda128, rocm, xpu, cpu] # Any cuda version number should work
 ```
 
 2. Start the Service again
