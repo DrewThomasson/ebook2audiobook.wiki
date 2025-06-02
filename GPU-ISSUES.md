@@ -97,7 +97,7 @@ docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
 
 # Docker compose
 
-1. Modify the `docker-compose.yml`
+1. Modify the `docker-compose.yml` or `podman-compose.yml`
 
 ```bash
 
