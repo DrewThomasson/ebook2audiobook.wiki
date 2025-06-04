@@ -43,7 +43,7 @@ Build cuda_12.2.r12.2/compiler.32793473_0
 ```
 </details>
 
-# Make sure that Ebook2Audiobook is _NOT_ running before you run these next commands ⬇️ 
+# ⚠️ Make sure that Ebook2Audiobook is _NOT_ running before you run these next commands ⬇️ 
 
 
 # Local installation
