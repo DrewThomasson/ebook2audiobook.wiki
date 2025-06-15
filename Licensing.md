@@ -1,15 +1,29 @@
-### Ebook2Audiobook is under the [Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)
+Here's how you can format your licensing information page in Markdown for better readability:
 
-### The tts engines are under their own specified licensing:
-TTS Engine licensing details can be found [here](https://github.com/Vaibhavs10/open-tts-tracker)
+---
 
-### Additionally, the express permission of any individual whose voice is being cloned is required.
+## Licensing Information
 
-### XTTS is currently in a limbo state with its licensing as the company shut down.
+**Ebook2Audiobook** is under the [[Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file).
 
-Details:
+---
 
-[coqui license](https://coqui.ai/faq)
+### TTS Engine Licensing
 
-[People talking about xtts licensing](https://github.com/coqui-ai/TTS/issues/3490)
+The TTS engines used are under their own specified licenses. You can find their licensing details [[here](https://github.com/Vaibhavs10/open-tts-tracker)](https://github.com/Vaibhavs10/open-tts-tracker).
 
+---
+
+### Voice Cloning Permissions
+
+Additionally, the express **permission of any individual whose voice is being cloned is required**.
+
+---
+
+### XTTS Licensing Status
+
+XTTS is currently in a limbo state with its licensing due to the company's shutdown.
+
+For more details, you can refer to:
+* [[Coqui AI FAQ](https://coqui.ai/faq)](https://coqui.ai/faq)
+* [[Discussion on XTTS licensing](https://github.com/coqui-ai/TTS/issues/3490)](https://github.com/coqui-ai/TTS/issues/3490)
