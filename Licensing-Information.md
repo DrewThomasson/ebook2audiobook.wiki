@@ -18,6 +18,8 @@ The TTS engines used are under their own specified licenses. You can find their 
 
 Additionally, the express **permission of any individual whose voice is being cloned is required**.
 
+Cloning, synthesizing, or reproducing the voice of any individual without their explicit, documented consent may violate privacy, publicity, or biometric laws
+
 ---
 
 ### XTTS Licensing Status
