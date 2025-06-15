@@ -4,13 +4,13 @@ Here's how you can format your licensing information page in Markdown for better
 
 ## Licensing Information
 
-**Ebook2Audiobook** is under the [[Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file).
+**Ebook2Audiobook** is under the [Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)
 
 ---
 
 ### TTS Engine Licensing
 
-The TTS engines used are under their own specified licenses. You can find their licensing details [[here](https://github.com/Vaibhavs10/open-tts-tracker)](https://github.com/Vaibhavs10/open-tts-tracker).
+The TTS engines used are under their own specified licenses. You can find their licensing details [here](https://github.com/Vaibhavs10/open-tts-tracker)
 
 ---
 
