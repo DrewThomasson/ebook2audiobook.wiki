@@ -1,5 +1,3 @@
-## Licensing Information
-
 **Ebook2Audiobook** is under the [Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)
 
 ---
