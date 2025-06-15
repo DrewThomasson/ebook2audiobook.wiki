@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+**This tool is intended for use with non-DRM, legally acquired eBooks only.** <br>
+The authors are not responsible for any misuse of this software or any resulting legal consequences. <br>
+Use this tool responsibly and in accordance with all applicable laws.
+
+
 **Ebook2Audiobook** is under the [Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)
 
 ---
