@@ -25,5 +25,5 @@ Additionally, the express **permission of any individual whose voice is being cl
 XTTS is currently in a limbo state with its licensing due to the company's shutdown.
 
 For more details, you can refer to:
-* [[Coqui AI FAQ](https://coqui.ai/faq)](https://coqui.ai/faq)
-* [[Discussion on XTTS licensing](https://github.com/coqui-ai/TTS/issues/3490)](https://github.com/coqui-ai/TTS/issues/3490)
+* [Coqui AI FAQ](https://coqui.ai/faq)
+* [Discussion on XTTS licensing](https://github.com/coqui-ai/TTS/issues/3490)
