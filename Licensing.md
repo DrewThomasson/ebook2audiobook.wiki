@@ -1,7 +1,3 @@
-Here's how you can format your licensing information page in Markdown for better readability:
-
----
-
 ## Licensing Information
 
 **Ebook2Audiobook** is under the [Apache 2.0 License](https://github.com/DrewThomasson/ebook2audiobook?tab=Apache-2.0-1-ov-file)
