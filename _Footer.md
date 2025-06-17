@@ -1,0 +1,1 @@
+[For GPU issues](https://github.com/DrewThomasson/ebook2audiobook/wiki/GPU-ISSUES)
