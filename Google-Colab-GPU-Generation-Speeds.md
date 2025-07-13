@@ -9,6 +9,10 @@ Google Colab Generation Speeds
 
 [short-poe-tell-tale-heart.txt](https://github.com/user-attachments/files/19360995/short-poe-tell-tale-heart.txt)
 
+## Audio file used in For the Voice cloning tests
+
+[CraigGutsy_24000.wav](https://github.com/DrewThomasson/ebook2audiobook/blob/main/voices/eng/elder/male/CraigGutsy_24000.wav)
+
 
 ## Raw Test Results:
 
