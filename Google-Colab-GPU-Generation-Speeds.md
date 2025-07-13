@@ -10,9 +10,6 @@ Google Colab Generation Speeds
 [short-poe-tell-tale-heart.txt](https://github.com/user-attachments/files/19360995/short-poe-tell-tale-heart.txt)
 
 
-GRAPH IMAGE HERE
-
-
 ## Raw Test Results:
 
 
