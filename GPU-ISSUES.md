@@ -55,6 +55,7 @@ Install the correct CUDA version of pytorch into the `.\python_env\` located in 
 ```bash
 cd ebook2audiobook # Go into the ebook2audiobook folder
 
+conda init powershell # Windows only
 conda activate .\python_env\ # Activate the Python env
 
 # For CUDA 12.8 
