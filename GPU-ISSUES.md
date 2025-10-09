@@ -56,6 +56,7 @@ Install the correct CUDA version of pytorch into the `.\python_env\` located in 
 cd ebook2audiobook # Go into the ebook2audiobook folder
 
 conda init powershell # Windows only
+source ~/Miniforge3/etc/profile.d/conda.sh # Mac or Linux only
 conda activate .\python_env\ # Activate the Python env
 
 # For CUDA 12.8
