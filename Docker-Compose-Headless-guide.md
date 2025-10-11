@@ -8,7 +8,7 @@ This means any file in the project root on your local machine is accessible insi
 So, to process a local file like `test.epub`, you just place it in the project root and reference it in the command as `./test.epub`.
 
 ### Example command:
-Make this modification
+Make this modification to the `docker-compose.yml`
 
 From this
 ```bash
