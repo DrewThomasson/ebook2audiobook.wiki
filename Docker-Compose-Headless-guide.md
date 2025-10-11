@@ -6,3 +6,15 @@ This means any file in the project root on your local machine is accessible insi
 * **Path in Container:** `/app/test.epub`
 
 So, to process a local file like `test.epub`, you just place it in the project root and reference it in the command as `./test.epub`.
+
+### Example command:
+Make this modification
+
+From this
+```bash
+command: []
+```
+To this
+```bash
+command: ["--headless", "--ebook", "./the-raven.epub", "--tts_engine", "yourtts"]
+```
