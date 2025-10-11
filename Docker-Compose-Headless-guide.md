@@ -16,5 +16,9 @@ command: []
 ```
 To this
 ```bash
-command: ["--headless", "--ebook", "./the-raven.epub", "--tts_engine", "yourtts"]
+command: ["--headless", "--ebook", "./tools/workflow-testing/test1.txt
+", "--tts_engine", "yourtts"]
 ```
+
+`tools/workflow-testing/test1.txt` is pointing to then [test1.txt
+](https://github.com/DrewThomasson/ebook2audiobook/blob/main/tools/workflow-testing/test1.txt) file located within the ebook2audiobook repo
