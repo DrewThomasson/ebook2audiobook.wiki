@@ -40,7 +40,7 @@ All CUDA version numbers should work, Ex: CUDA 11.6-> cuda116
 ### Docker headless guide
 
 > [!IMPORTANT]
-**For simpler headless setup use the [Compose](#compose-headless).** <br>
+**For simpler headless setup use the [Compose](https://github.com/DrewThomasson/ebook2audiobook/wiki/Docker-Compose-Headless-guide).** <br>
 
 - Before you do run this you need to create a dir named "input-folder" in your current dir
   which will be linked, This is where you can put your input files for the docker image to see
