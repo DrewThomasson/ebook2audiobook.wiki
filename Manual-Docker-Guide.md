@@ -17,7 +17,7 @@ This command will start the Gradio interface on port 7860.(localhost:7860)
 
 ### Building the Docker Container
 > [!IMPORTANT]
-**Check out the Build [Arguments](docker-build-arguments) .** <br>
+**Check out the Build [Arguments](#docker-build-arguments) .** <br>
 
 - You can manually build the docker image with the command:
 ```powershell
