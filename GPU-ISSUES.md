@@ -59,14 +59,17 @@ conda init powershell # Windows only
 source ~/Miniforge3/etc/profile.d/conda.sh # Mac or Linux only
 conda activate .\python_env\ # Activate the Python env
 
+# For CUDA 13
+pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130
+
 # For CUDA 12.8
 pip install --no-cache-dir torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128
 
-# For CUDA 11.8
-pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
-
 # For CUDA 12.1
 pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+# For CUDA 11.8
+pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
 
 # etc...
 
@@ -82,6 +85,9 @@ pip install --no-cache-dir torch torchvision torchaudio --index-url https://down
 1. First build the image with the correct CUDA version
 
 ```bash
+# For CUDA 13
+docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda130
+
 # For CUDA 12.8
 docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda128
 
@@ -107,7 +113,7 @@ docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
 
 Change *gpu-disabled -> *gpu-enabled
 # Specify the correct Torch CUDA VERSION at 
-TORCH_VERSION= [cuda121, cuda118, cuda128, rocm, xpu, cpu]  # All CUDA version numbers should work, Ex: CUDA 11.6-> cuda116
+TORCH_VERSION= [cuda121, cuda118, cuda128, cuda130, rocm, xpu, cpu]  # All CUDA version numbers should work, Ex: CUDA 11.6-> cuda116
 ```
 
 2. Start the Service again
