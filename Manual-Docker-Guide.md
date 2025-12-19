@@ -48,7 +48,7 @@ mkdir input-folder && mkdir Audiobooks
 docker run --pull always --rm \
     -v $(pwd)/input-folder:/app/input_folder \
     -v $(pwd)/audiobooks:/app/audiobooks \
-    athomasson2/ebook2audiobook \
+    athomasson2/ebook2audiobook:cpu \
     --headless --ebook /input_folder/YOUR_EBOOK_FILE
 ```
 - The output Audiobooks will be found in the Audiobook folder which will also be located
@@ -58,7 +58,7 @@ docker run --pull always --rm \
 #### To get the help command for the other parameters this program has you can run this 
 
 ```bash
-docker run --pull always --rm athomasson2/ebook2audiobook --help
+docker run --pull always --rm athomasson2/ebook2audiobook:cpu --help
 
 ```
 That will output this 
@@ -77,8 +77,8 @@ For example:
 - My NVIDIA GPU isnt being detected?? -> [GPU ISSUES Wiki Page](https://github.com/DrewThomasson/ebook2audiobook/wiki/GPU-ISSUES)
 
 - `python: can't open file '/home/user/app/app.py': [Errno 2] No such file or directory` (Just remove all post arguments as I replaced the `CMD` with `ENTRYPOINT` in the [Dockerfile](Dockerfile))
-  - Example: `docker run --pull always athomasson2/ebook2audiobook app.py --script_mode full_docker` - > corrected - > `docker run --pull always athomasson2/ebook2audiobook`
-  - Arguments can be easily added like this now `docker run --pull always athomasson2/ebook2audiobook --share`
+  - Example: `docker run --pull always athomasson2/ebook2audiobook:cpu app.py --script_mode full_docker` - > corrected - > `docker run --pull always athomasson2/ebook2audiobook:cpu`
+  - Arguments can be easily added like this now `docker run --pull always athomasson2/ebook2audiobook:cpu --share`
 
 - Docker gets stuck downloading Fine-Tuned models.
   (This does not happen for every computer but some appear to run into this issue)
@@ -87,5 +87,5 @@ For example:
   Example of adding this fix in the `docker run` command
 ```Dockerfile
 docker run --pull always --rm --gpus all -e HF_HUB_DISABLE_PROGRESS_BARS=1 -e HF_HUB_ENABLE_HF_TRANSFER=0 \
-    -p 7860:7860 athomasson2/ebook2audiobook
+    -p 7860:7860 athomasson2/ebook2audiobook:cpu
 ```
