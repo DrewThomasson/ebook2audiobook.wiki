@@ -1,14 +1,10 @@
 ### Running the pre-built Docker Container
 
-Available pre-build tags: `latest` (CUDA 11.8)
+Available pre-build tags: `cpu`
 
  -Run with CPU only
 ```powershell
-docker run --pull always --rm -p 7860:7860 athomasson2/ebook2audiobook:latest
-```
- -Run with GPU Speedup (NVIDIA compatible only)
-```powershell
-docker run --pull always --rm --gpus all -p 7860:7860 athomasson2/ebook2audiobook:latest
+docker run --pull always --rm -p 7860:7860 athomasson2/ebook2audiobook:cpu
 ```
 
 This command will start the Gradio interface on port 7860.(localhost:7860)
