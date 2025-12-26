@@ -19,7 +19,7 @@ sycl-ls
 >[!NOTE]
   **Replace [XXX] in the commands below by your gpu and version.<br>
   example: cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc.<br>
-  xpu, mps and cpu don't need a version.
+  xpu, mps and cpu don't need a version.**
 
 ### Native mode
 First of all delete completely any previous ebook2audiobook folder.
