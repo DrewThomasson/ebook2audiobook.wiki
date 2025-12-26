@@ -5,31 +5,9 @@
 ```bash
 # You can check with either of these commands
 
-nvidia-smi # Using NVIDIA System Management Interface
-
 nvcc --version # Using the CUDA Toolkit Version (Compiler Version)
 
-nvcc -V # Using the CUDA Toolkit Version (Compiler Version)
-
 ```
-<details>
-  <summary>Example nvidia-smi Output Click to expand</summary>
-
-```bash
-+-----------------------------------------------------------------------------+
-| NVIDIA-SMI 535.104.05   Driver Version: 535.104.05   CUDA Version: 12.2     |
-|-------------------------------+----------------------+----------------------+
-| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
-| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
-|                               |                      |               MIG M. |
-|===============================+======================+======================|
-|   0  NVIDIA GeForce RTX 4090    Off  | 00000000:01:00.0 Off |                  N/A |
-|  0%   34C    P8    23W / 450W |     22MiB / 24564MiB |      0%      Default |
-|                               |                      |                  N/A |
-+-------------------------------+----------------------+----------------------+
-...
-```
-</details>
 
 <details>
   <summary>Example nvcc Output Click to expand</summary>
@@ -43,86 +21,102 @@ Build cuda_12.2.r12.2/compiler.32793473_0
 ```
 </details>
 
-# ⚠️ Make sure that Ebook2Audiobook is _NOT_ running before you run these next commands ⬇️ 
-
-
 # Local installation
 
-Install the correct CUDA version of pytorch into the `.\python_env\` located in the ebook2audiobook
+Install the correct CUDA version of pytorch into the `./python_env` located in the ebook2audiobook
 
-- The `.\python_env\` is created when you first run `ebook2audiobook.cmd` or `ebook2audiobook.sh`
+- The `./python_env` is created when you first run `ebook2audiobook.cmd` (Windows) or `./ebook2audiobook.sh` (Linux/MacOS)
 
 ```bash
+# Windows Users: you must use "\" rather than "/" for all paths in the following example
+
 cd ebook2audiobook # Go into the ebook2audiobook folder
 
 conda init powershell # Windows only
-source ~/Miniforge3/etc/profile.d/conda.sh # Mac or Linux only
-conda activate .\python_env\ # Activate the Python env
+source ~/Miniforge3/etc/profile.d/conda.sh # MacOS or Linux only
 
-# For CUDA 13
-pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130
+conda activate ./python_env # Activate the Python env
 
-# For CUDA 12.8
-pip install --no-cache-dir torch==2.7.0 torchvision==0.22.0 torchaudio==2.7.0 --index-url https://download.pytorch.org/whl/cu128
+# CUDA (replace cu[XXX] by your version like cu128 for CUDA 12.8)
+pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu[XXX]
 
-# For CUDA 12.1
-pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# ROCm (replace rocm[XXX] by your version like rocm6.4 for ROCm 6.4)
+pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm[XXX]
 
-# For CUDA 11.8
-pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# XPU
+pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/xpu
 
-# etc...
+# MPS
+pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/mps
 
 # Run ebook2audiobook again to see if it worked
 
-./ebook2audiobook.cmd # Windows
+ebook2audiobook.cmd # Windows
 
 ./ebook2audiobook.sh # Mac/Linux
 ```
 
 # Docker
 
-1. First build the image with the correct CUDA version
+1. Build
 
 ```bash
-# For CUDA 13
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda130
+# for All CPU/GPU/MPS
 
-# For CUDA 12.8
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda128
+# Windows
+ebook2audiobook.cmd --script_mode build_docker
 
-# For CUDA 12.1
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda121
-
-# For CUDA 11.8
-docker build -t athomasson2/ebook2audiobook . --build-arg TORCH_VERSION=cuda118
-
+# Linux/MacOS
+./ebook2audiobook.sh --script_mode build_docker
 ```
 
-2. Try running the build ebook2audiobook image
+2. Run
 
 ```bash
-docker run --rm -p 7860:7860 athomasson2/ebook2audiobook
+# GUI mode
+        # CPU:
+        docker run --rm -it -p 7860:7860 ebook2audiobook:cpu
+        # CUDA:
+        docker run --gpus all --rm -it -p 7860:7860 ebook2audiobook:cu[118/121/128 etc..]
+        # ROCM:
+        docker run --device=/dev/kfd --device=/dev/dri --rm -it -p 7860:7860 ebook2audiobook:rocm[6.0/6.1/6.4 etc..]
+        # XPU:
+        docker run --device=/dev/dri --rm -it -p 7860:7860 ebook2audiobook:xpu
+        # JETSON:
+        docker run --runtime nvidia  --rm -it -p 7860:7860 ebook2audiobook:jetson[60/61 etc...]
+
+# Headless mode
+        # CPU:
+        docker run --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:cpu --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+        # CUDA:
+        docker run --gpus all --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:cu[118/122/126 etc..] --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+        # ROCM:
+        docker run --device=/dev/kfd --device=/dev/dri --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:rocm[6.0/6.1/6.4 etc..] --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+        # XPU:
+        docker run --device=/dev/dri --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:xpu --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+        # JETSON:
+        docker run --runtime nvidia --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:jetson[60/61 etc...] --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
 ```
 
-# Docker compose
+# Docker compose and Podman compose
 
-1. Modify the `docker-compose.yml` or `podman-compose.yml`
+1. Build
 
 ```bash
+# Windows
+ebook2audiobook.cmd --script_mode build_docker
 
-Change *gpu-disabled -> *gpu-enabled
-# Specify the correct Torch CUDA VERSION at 
-TORCH_VERSION= [cuda121, cuda118, cuda128, cuda130, rocm, xpu, cpu]  # All CUDA version numbers should work, Ex: CUDA 11.6-> cuda116
+#Linux/MacOS
+./ebook2audiobook.sh --script_mode build_docker
 ```
 
-2. Start the Service again
+2. Run
 
 ```
-# Docker
-docker-compose up -d # To update add --build
+# Docker Compose
+docker-compose up -d
 
-# Podman
-podman compose -f podman-compose.yml up -d # To update add --build
+# Podman Compose
+podman compose -f podman-compose.yml up -d
 ```
 
