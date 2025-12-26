@@ -29,13 +29,11 @@ ebook2audiobook.cmd
 # Linux/MacOS
 ./ebook2audiobook.sh
 ```
-Once installed, quit ebook2audiobook terminal with the key "Ctr+C".
-
-- <i>Windows Users: you must use "\\" rather than "/" for all paths in the following example</i>
-
+Once installed, quit ebook2audiobook terminal with the key "Ctr+C".<br/>
+<br/>
 Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
-
 ```bash
+# Windows Users: you must use "\\" rather than "/" for all paths in the following example
 
 conda init powershell # Windows only
 source ~/Miniforge3/etc/profile.d/conda.sh # MacOS or Linux only
