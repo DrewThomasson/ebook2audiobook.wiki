@@ -33,8 +33,6 @@ Once installed, quit ebook2audiobook terminal with the key "Ctr+C".<br/>
 <br/>
 Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
 ```bash
-# Windows Users: you must use "\" rather than "/" for all paths in the following example
-
 conda init powershell # Windows only
 source ~/Miniforge3/etc/profile.d/conda.sh # MacOS or Linux only
 
@@ -88,6 +86,7 @@ ebook2audiobook.cmd --script_mode build_docker
         docker run --runtime nvidia  --rm -it -p 7860:7860 ebook2audiobook:jetson[60/61 etc...]
 
 # Headless mode
+# Windows Users: you must use "\" rather than "/" for all paths but device path
         # CPU:
         docker run --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:cpu --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
         # CUDA:
