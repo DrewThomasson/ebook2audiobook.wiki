@@ -17,7 +17,7 @@ uname -a
 ```
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
 
-# Local installation
+# Native installation
 
 Install the correct CUDA version of pytorch into the `./python_env` located in the ebook2audiobook
 
