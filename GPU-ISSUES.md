@@ -13,13 +13,13 @@ rocminfo
 sycl-ls
 
 ```
-- Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py.<br/>
+- Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py.<br>
   Once your toolkit version is compatible, you can go to the next step.
 
 >[!NOTE]
-**Replace [XXX] in the commands below by your gpu and version.<br/>
-example: cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc.<br/>
-xpu, mps and cpu don't need a version.
+  **Replace [XXX] in the commands below by your gpu and version.<br>
+  example: cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc.<br>
+  xpu, mps and cpu don't need a version.
 
 ### Native mode
 First of all delete completely any previous ebook2audiobook folder.
