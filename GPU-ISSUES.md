@@ -16,12 +16,12 @@ sycl-ls
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py.<br/>
   Once your toolkit version is compatible, you can go to the next step.
 
+replace [XXX] by your gpu and version, i.e. cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc. xpu, mps and cpu don't need a version.
+
 ### Native mode
 First of all delete completely any previous ebook2audiobook folder.
 Then clone again the ebook2audiobook git repo or the last version and make a first run
 to create the python virtual environment.
-
-- replace [XXX] by your gpu and version, i.e. cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc. xpu, mps and cpu don't need a version.
 
 ```bash
 cd ebook2audiobook
