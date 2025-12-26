@@ -1,6 +1,6 @@
-### Help! I'm running ebook2audiobook but my NVIDIA/ROCm/XPU GPU is never detected only CPU works!
+## Help! pytorch is not compatible with My NVIDIA/ROCm/XPU GPU!
 
-## First check if the toolkit and which version is installed
+# Check if the toolkit and which version is installed
 
 ```bash
 # CUDA
