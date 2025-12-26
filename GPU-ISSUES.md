@@ -1,25 +1,21 @@
-## Help! I'm running ebook2audiobook but my NVIDIA GPU is never detected only CPU works!
+## Help! I'm running ebook2audiobook but my NVIDIA/ROCm/XPU/JETSON GPU is never detected only CPU works!
 
 ## First check what CUDA version You have installed
 
 ```bash
-# You can check with either of these commands
+# CUDA
+nvcc --version
 
-nvcc --version # Using the CUDA Toolkit Version (Compiler Version)
+# ROCm
+rocminfo
 
+# XPU
+sycl-ls
+
+# JETSON
+uname -a
 ```
-
-<details>
-  <summary>Example nvcc Output Click to expand</summary>
-
-```bash
-nvcc: NVIDIA (R) Cuda compiler driver
-Copyright (c) 2005-2023 NVIDIA Corporation
-Built on Mon_Apr__3_17:16:06_PDT_2023
-Cuda compilation tools, release 12.2, V12.2.140
-Build cuda_12.2.r12.2/compiler.32793473_0
-```
-</details>
+- Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
 
 # Local installation
 
