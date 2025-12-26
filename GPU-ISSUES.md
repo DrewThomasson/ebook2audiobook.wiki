@@ -1,6 +1,6 @@
-## Help! pytorch is not compatible with My NVIDIA/ROCm/XPU GPU!
+# Help! pytorch is not compatible with My NVIDIA/ROCm/XPU GPU!
 
-# Check if the toolkit and which version is installed
+### Check if the toolkit and which version is installed
 
 ```bash
 # CUDA
@@ -16,7 +16,7 @@ sycl-ls
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py.<br/>
   Once your toolkit version is compatible, you can go to the next step.
 
-# Native mode
+### Native mode
 First of all delete completely any previous ebook2audiobook folder.
 Then clone again the ebook2audiobook git repo or the last version and make a first run
 to create the python virtual environment.
@@ -57,7 +57,7 @@ ebook2audiobook.cmd # Windows
 ./ebook2audiobook.sh # Mac/Linux
 ```
 
-# Docker mode
+### Docker mode
 
 1. Build
 
