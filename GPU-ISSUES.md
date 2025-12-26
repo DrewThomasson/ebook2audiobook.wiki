@@ -64,8 +64,6 @@ ebook2audiobook.cmd --script_mode build_docker
 ```
 
 2. Run
-- <i>Windows Users: you must use "\\" rather than "/" for all paths in the following example</i>
-
 ```bash
 # GUI mode
         # CPU:
