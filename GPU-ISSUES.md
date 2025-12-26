@@ -15,7 +15,7 @@ sycl-ls
 ```
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
 
-# Native installation
+# Native mode
 - <i>Windows Users: you must use "\\" rather than "/" for all paths in the following example</i>
 
 Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
@@ -49,7 +49,7 @@ ebook2audiobook.cmd # Windows
 ./ebook2audiobook.sh # Mac/Linux
 ```
 
-# Docker
+# Docker mode
 
 1. Build
 
