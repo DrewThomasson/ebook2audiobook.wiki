@@ -17,7 +17,7 @@ sycl-ls
   Once your toolkit version is compatible, you can go to the next step.
 
 >[!NOTE]
-***replace [XXX] in the commands below by your gpu and version.<br/>
+**Replace [XXX] in the commands below by your gpu and version.<br/>
 example: cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc.<br/>
 xpu, mps and cpu don't need a version.
 
