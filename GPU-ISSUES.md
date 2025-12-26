@@ -1,6 +1,6 @@
 ## Help! I'm running ebook2audiobook but my NVIDIA/ROCm/XPU GPU is never detected only CPU works!
 
-## First check what CUDA version You have installed
+## First check if the toolkit and which version is installed
 
 ```bash
 # CUDA
