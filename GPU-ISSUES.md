@@ -14,16 +14,28 @@ sycl-ls
 
 ```
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
+  Once your toolkit version is compatible, you can go to the next step.
 
 # Native mode
+First of all delete completely any previous ebook2audiobook folder.
+Then clone again the ebook2audiobook git repo or the last version and make a first run
+to create the python virtual environment.
+```bash
+cd ebook2audiobook
+
+# Windows
+ebook2audiobook.cmd
+
+# Linux/MacOS
+./ebook2audiobook.sh
+```
+Once installed, quit ebook2audiobook terminal with the key "Ctr+C".
+
 - <i>Windows Users: you must use "\\" rather than "/" for all paths in the following example</i>
 
 Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
 
-- The `./python_env` is created when you start the first run `ebook2audiobook.cmd` (Windows) or `./ebook2audiobook.sh` (Linux/MacOS)
-
 ```bash
-cd ebook2audiobook # Go into the ebook2audiobook folder
 
 conda init powershell # Windows only
 source ~/Miniforge3/etc/profile.d/conda.sh # MacOS or Linux only
