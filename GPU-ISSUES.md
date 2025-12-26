@@ -99,16 +99,18 @@ ebook2audiobook.cmd --script_mode build_docker
         docker run --runtime nvidia --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:jetson[60/61 etc...] --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
 ```
 
-# Docker compose and Podman compose
+### Docker compose and Podman compose
 
 1. Build
 
 ```bash
-# Windows
-ebook2audiobook.cmd --script_mode build_docker
+# replace [XXX] by your gpu and version, i.e. cu128 for cuda 12.8, rocm6.2 for rocm 6.2, xpu or cpu.
 
-#Linux/MacOS
-./ebook2audiobook.sh --script_mode build_docker
+# Docker compose
+DEVICE_TAG=[XXX] docker-compose up -d --build
+
+# Podman compose
+DEVICE_TAG=[XXX] podman compose -f podman-compose.yml up -d --build
 ```
 
 2. Run
