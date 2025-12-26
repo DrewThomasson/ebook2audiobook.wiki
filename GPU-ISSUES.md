@@ -13,7 +13,7 @@ rocminfo
 sycl-ls
 
 ```
-- Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
+- Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py.<br/>
   Once your toolkit version is compatible, you can go to the next step.
 
 # Native mode
