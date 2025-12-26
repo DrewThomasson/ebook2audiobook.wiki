@@ -1,4 +1,4 @@
-## Help! I'm running ebook2audiobook but my NVIDIA/ROCm/XPU/JETSON GPU is never detected only CPU works!
+## Help! I'm running ebook2audiobook but my NVIDIA/ROCm/XPU GPU is never detected only CPU works!
 
 ## First check what CUDA version You have installed
 
@@ -12,20 +12,17 @@ rocminfo
 # XPU
 sycl-ls
 
-# JETSON
-uname -a
 ```
 - Check if your version is compatible with the min/max version of ebook2audiobook in lib/conf.py
 
 # Native installation
+- <i>Windows Users: you must use "\" rather than "/" for all paths in the following example</i>
 
-Install the correct CUDA version of pytorch into the `./python_env` located in the ebook2audiobook
+Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
 
-- The `./python_env` is created when you first run `ebook2audiobook.cmd` (Windows) or `./ebook2audiobook.sh` (Linux/MacOS)
+- The `./python_env` is created when you start the first run `ebook2audiobook.cmd` (Windows) or `./ebook2audiobook.sh` (Linux/MacOS)
 
 ```bash
-# Windows Users: you must use "\" rather than "/" for all paths in the following example
-
 cd ebook2audiobook # Go into the ebook2audiobook folder
 
 conda init powershell # Windows only
@@ -67,6 +64,7 @@ ebook2audiobook.cmd --script_mode build_docker
 ```
 
 2. Run
+- <i>Windows Users: you must use "\" rather than "/" for all paths in the following example</i>
 
 ```bash
 # GUI mode
