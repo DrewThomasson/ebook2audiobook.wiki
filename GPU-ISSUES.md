@@ -1,4 +1,4 @@
-# Help! pytorch is not compatible with My NVIDIA/ROCm/XPU GPU!
+## Help! torch library is not compatible with My NVIDIA/ROCm/XPU GPU!
 
 ### Check if the toolkit and which version is installed
 
@@ -20,41 +20,17 @@ sycl-ls
 First of all delete completely any previous ebook2audiobook folder.
 Then clone again the ebook2audiobook git repo or the last version and make a first run
 to create the python virtual environment.
+
+- replace [XXX] by your gpu and version, i.e. cu128 for cuda 12.8, rocm6.2 for rocm 6.2 etc. xpu, mps and cpu don't need a version.
+
 ```bash
 cd ebook2audiobook
 
 # Windows
-ebook2audiobook.cmd
+DEVICE_TAG=[XXX] ebook2audiobook.cmd
 
 # Linux/MacOS
-./ebook2audiobook.sh
-```
-Once installed, quit ebook2audiobook terminal with the key "Ctr+C".<br/>
-<br/>
-Install the correct CUDA/ROCm/XPU pytorch into the `./python_env` located in the ebook2audiobook
-```bash
-conda init powershell # Windows only
-source ~/Miniforge3/etc/profile.d/conda.sh # MacOS or Linux only
-
-conda activate ./python_env # Activate the Python env
-
-# CUDA (replace cu[XXX] by your version like cu128 for CUDA 12.8)
-pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu[XXX]
-
-# ROCm (replace rocm[XXX] by your version like rocm6.4 for ROCm 6.4)
-pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/rocm[XXX]
-
-# XPU
-pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/xpu
-
-# MPS
-pip install --no-cache-dir torch==2.7.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/mps
-
-# Run ebook2audiobook again to see if it worked
-
-ebook2audiobook.cmd # Windows
-
-./ebook2audiobook.sh # Mac/Linux
+DEVICE_TAG=[XXX] ./ebook2audiobook.sh
 ```
 
 ### Docker mode
@@ -65,10 +41,10 @@ ebook2audiobook.cmd # Windows
 # for All CPU/GPU/MPS
 
 # Windows
-ebook2audiobook.cmd --script_mode build_docker
+DEVICE_TAG=[XXX] ebook2audiobook.cmd --script_mode build_docker
 
 # Linux/MacOS
-./ebook2audiobook.sh --script_mode build_docker
+DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
 ```
 
 2. Run
@@ -104,7 +80,6 @@ ebook2audiobook.cmd --script_mode build_docker
 1. Build
 
 ```bash
-# replace [XXX] by your gpu and version, i.e. cu128 for cuda 12.8, rocm6.2 for rocm 6.2, xpu or cpu.
 
 # Docker compose
 DEVICE_TAG=[XXX] docker-compose up -d --build
