@@ -30,7 +30,7 @@ to create the python virtual environment.
 cd ebook2audiobook
 
 # Windows
-DEVICE_TAG=[XXX] ebook2audiobook.cmd
+set DEVICE_TAG=[XXX] && ebook2audiobook.cmd
 
 # Linux/MacOS
 DEVICE_TAG=[XXX] ./ebook2audiobook.sh
@@ -44,7 +44,7 @@ DEVICE_TAG=[XXX] ./ebook2audiobook.sh
 # for All CPU/GPU/MPS
 
 # Windows
-DEVICE_TAG=[XXX] ebook2audiobook.cmd --script_mode build_docker
+set DEVICE_TAG=[XXX] && ebook2audiobook.cmd --script_mode build_docker
 
 # Linux/MacOS
 DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
