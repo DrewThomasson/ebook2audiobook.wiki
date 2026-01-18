@@ -30,10 +30,16 @@ to create the python virtual environment.
 cd ebook2audiobook
 
 # Windows
-set DEVICE_TAG=[XXX] && ebook2audiobook.cmd
+    # Hardware autodetection
+    ebook2audiobook.cmd
+    # Hardware tagged
+    set DEVICE_TAG=[XXX] && ebook2audiobook.cmd
 
 # Linux/MacOS
-DEVICE_TAG=[XXX] ./ebook2audiobook.sh
+    # Hardware autodetection
+    ./ebook2audiobook.sh
+    # Hardware tagged
+    DEVICE_TAG=[XXX] ./ebook2audiobook.sh
 ```
 
 ### Docker mode
@@ -44,10 +50,16 @@ DEVICE_TAG=[XXX] ./ebook2audiobook.sh
 # for All CPU/GPU/MPS
 
 # Windows
-set DEVICE_TAG=[XXX] && ebook2audiobook.cmd --script_mode build_docker
+    # Hardware autodetection
+    ebook2audiobook.cmd --script_mode build_docker
+    # Hardware tagged
+    set DEVICE_TAG=[XXX] && ebook2audiobook.cmd --script_mode build_docker
 
 # Linux/MacOS
-DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
+    # Hardware autodetection
+    ./ebook2audiobook.sh --script_mode build_docker
+    # Hardware tagged
+    DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
 ```
 
 2. Run
@@ -78,26 +90,51 @@ DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
         docker run --runtime nvidia --rm -it -v "/my/real/ebooks/folder/absolute/path:/app/ebooks" -v "/my/real/output/folder/absolute/path:/app/audiobooks" -p 7860:7860 ebook2audiobook:jetson[60/61 etc...] --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
 ```
 
-### Docker compose and Podman compose
+### Docker Compose
 
 1. Build
 
 ```bash
 
-# Docker compose
-DEVICE_TAG=[XXX] docker-compose up -d --build
+# i.e. cuda 12.8
 
-# Podman compose
-DEVICE_TAG=[XXX] podman compose -f podman-compose.yml up -d --build
+DEVICE_TAG=cu128 docker compose --progress plain --profile gpu up -d --build
+
 ```
 
 2. Run
 
-```
-# Docker Compose
-docker-compose up -d
+```bash
 
-# Podman Compose
-podman compose -f podman-compose.yml up -d
+# GUI mode
+DEVICE_TAG=cu128 docker compose --profile gpu up -d
+
+# Headless mode
+DEVICE_TAG=cu128 docker compose --profile gpu run --rm ebook2audiobook --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+
 ```
 
+
+### Podman Compose
+
+1. Build
+
+```bash
+
+# i.e. cuda 12.8
+
+DEVICE_TAG=cu128 podman-compose -f podman-compose.yml up -d --build
+
+```
+
+2. Run
+
+```bash
+
+# GUI mode
+DEVICE_TAG=cu128 podman-compose -f podman-compose.yml up -d
+
+# Headless mode
+DEVICE_TAG=cu128 podman-compose -f podman-compose.yml run --rm ebook2audiobook --headless --ebook "/app/ebooks/myfile.pdf" [--voice /app/my/voicepath/voice.mp3 etc..]
+
+```
