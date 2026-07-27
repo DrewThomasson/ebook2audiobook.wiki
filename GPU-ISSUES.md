@@ -70,9 +70,9 @@ cd ebook2audiobook
         # Docker:
         DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker
         # Docker Compose:
-        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --script_mode compose
+        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --docker_mode compose
         # Docker Podman:
-        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --script_mode podman
+        DEVICE_TAG=[XXX] ./ebook2audiobook.sh --script_mode build_docker --docker_mode podman
     # Hardware tagged
         DEVICE_TAG=[XXX] ./ebook2audiobook.sh ...
 ```
